@@ -1,15 +1,14 @@
-#include<stdio.h>
+#include <stdio.h>
+#include <stdlib.h>
 #include "music.h"
-#include<stdlib.h>
 
-
-int main(){
+int main()
+{
     int choice;
 
     while (1)
     {
-        
-        printf(" MUSIC PLAYLIST MANAGER\n");
+        printf("\n MUSIC PLAYLIST MANAGER \n");
         printf("1. Add Song\n");
         printf("2. Display Playlist\n");
         printf("3. Play Current Song\n");
@@ -20,7 +19,7 @@ int main(){
         printf("Enter your choice: ");
         scanf("%d", &choice);
 
-        switch(choice)
+        switch (choice)
         {
             case 1:
                 addSong();
@@ -46,7 +45,7 @@ int main(){
                 exit(0);
 
             default:
-                printf("\nInvalid choice!\n");
+                printf("\nInvalid choice!.\n");
         }
     }
 
